@@ -1,0 +1,6 @@
+student_id: NhungNTH24MSE232178
+thesis_root: ..              # NhungNTH24MSE232178/Thesis2026
+breastdcedl_root: ../BreastDCEDL
+dataset_root: ../dataset
+runs_root: ../runs
+metadata: ../BreastDCEDL/BreastDCEDL_metadata.csv

@@ -1,0 +1,6 @@
+student_id: NhungNTH24MSE232178
+project: NhungNTH24MSE232178-pcr-random-forest
+exp_id: NhungNTH24MSE232178-exp001-pcr-rf-smoke
+model: random_forest
+target: pCR
+limit_per_split: 40
